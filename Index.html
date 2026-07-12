@@ -1,31 +1,98 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-  <meta charset="UTF-8">
-  <title>Juego</title>
-  <link rel="stylesheet" href="style.css">
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Triangle Runner</title>
+
+    <link rel="stylesheet" href="style.css">
+
 </head>
+
 <body>
 
-<div id="menu" class="screen active">
-  <h1>Juego</h1>
+    <!-- ========================= -->
+    <!-- MENÚ PRINCIPAL -->
+    <!-- ========================= -->
 
-  <div class="menu-box">
-    <input id="username" placeholder="Nombre del jugador">
+    <div id="menu" class="screen active">
 
-    <select id="difficulty">
-      <option value="1">Fácil</option>
-      <option value="2">Media</option>
-      <option value="3">Difícil</option>
-      <option value="4">Demencial</option>
-    </select>
+        <h1>🔺 Triangle Runner</h1>
 
-    <button id="startBtn">Nuevo Juego</button>
-    <button id="historyBtn">Histórico</button>
-  
-    
-  </div>
+        <div class="menu-box">
+
+            <button id="startBtn">
+                Jugar
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- ========================= -->
+    <!-- JUEGO -->
+    <!-- ========================= -->
+
+    <div id="game">
+
+    <div class="game-frame">
+
+        <div class="top-bar">
+
+            <div class="game-title">
+                🔺 TRIANGLE RUNNER
+            </div>
+
+            <div class="hud">
+
+                <span id="livesHUD">❤️❤️❤️</span>
+
+            </div>
+
+        </div>
+
+        <canvas id="canvas" width="900" height="500"></canvas>
+
+        <div class="bottom-bar">
+
+            <span>ESPACIO = SALTAR</span>
+
+            <span id="difficultyHUD">NORMAL</span>
+
+        </div>
+
+    </div>
+
 </div>
+
+    <!-- ========================= -->
+    <!-- GAME OVER -->
+    <!-- ========================= -->
+
+    <div id="gameOver" class="screen">
+
+        <h1>GAME OVER</h1>
+
+        <div class="menu-box">
+
+            <button id="restartBtn">
+                Reiniciar
+            </button>
+
+            <button id="menuBtn">
+                Volver al menú
+            </button>
+
+        </div>
+
+    </div>
+
     <script src="init.js"></script>
+
 </body>
+
 </html>
