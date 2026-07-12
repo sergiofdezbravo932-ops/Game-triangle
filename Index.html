@@ -1,31 +1,89 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-  <meta charset="UTF-8">
-  <title>Juego</title>
-  <link rel="stylesheet" href="style.css">
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Triangle Runner</title>
+
+    <link rel="stylesheet" href="style.css">
+
 </head>
+
 <body>
 
-<div id="menu" class="screen active">
-  <h1>Juego</h1>
 
-  <div class="menu-box">
-    <input id="username" placeholder="Nombre del jugador">
+    <div class="menu screen active">
 
-    <select id="difficulty">
-      <option value="1">Fácil</option>
-      <option value="2">Media</option>
-      <option value="3">Difícil</option>
-      <option value="4">Demencial</option>
-    </select>
+        <h1>🔺 Triangle Runner</h1>
 
-    <button id="startBtn">Nuevo Juego</button>
-    <button id="historyBtn">Histórico</button>
-  
+        <div class="menu-box">
+
+            <button class="startBtn">
+                Jugar
+            </button>
+
+        </div>
+
+    </div>
+
     
-  </div>
+    <div class="game">
+
+    <div class="game-frame">
+
+        <div class="top-bar">
+
+            <div class="game-title">
+                🔺 TRIANGLE RUNNER
+            </div>
+
+            <div class="hud">
+
+                <span class="livesHUD">❤️❤️❤️</span>
+
+            </div>
+
+        </div>
+
+        <canvas class="canvas" width="900" height="500"></canvas>
+
+        <div class="bottom-bar">
+
+            <span>ESPACIO = SALTAR</span>
+
+           
+        </div>
+
+    </div>
+
 </div>
+
+    
+
+    <div class="gameOver screen">
+
+        <h1>GAME OVER</h1>
+
+        <div class="menu-box">
+
+            <button class="restartBtn">
+                Reiniciar
+            </button>
+
+            <button class="menuBtn">
+                Volver al menú
+            </button>
+
+        </div>
+
+    </div>
+
     <script src="init.js"></script>
+
 </body>
+
 </html>
