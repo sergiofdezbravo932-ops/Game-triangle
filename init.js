@@ -1,26 +1,22 @@
-// ----------------------------
-// ELEMENTOS HTML
-// ----------------------------
 
-const menu = document.getElementById("menu");
-const game = document.getElementById("game");
-const startBtn = document.getElementById("startBtn");
-const gameOver = document.getElementById("gameOver");
-const restartBtn = document.getElementById("restartBtn");
-const menuBtn = document.getElementById("menuBtn");
 
-const canvas = document.getElementById("canvas");
+const menu = document.querySelector(".menu");
+const game = document.querySelector(".game");
+const startBtn = document.querySelector(".startBtn");
+const gameOver = document.querySelector(".gameOver");
+const restartBtn = document.querySelector(".restartBtn");
+const menuBtn = document.querySelector(".menuBtn");
+
+const canvas = document.querySelector(".canvas");
 const ctx = canvas.getContext("2d");
 
-const livesHUD = document.getElementById("livesHUD");
+const livesHUD = document.querySelector(".livesHUD");
 const scoreHUD = document.getElementById("scoreHUD");
 
 canvas.width = 900;
 canvas.height = 500;
 
-// ----------------------------
-// VARIABLES
-// ----------------------------
+
 
 let gameRunning = false;
 let lives = 3;
@@ -31,7 +27,7 @@ const groundX = 60;
 const obsGroundY = 360;
 const obsGroundX = 900;
 
-// Jugador
+
 const player = {
     x: groundX,
     y: groundY,
@@ -43,7 +39,7 @@ const player = {
     jumping: false
 };
 
-// Obstáculo
+
 const obstacle = {
     x: obsGroundX,
     y: obsGroundY,
@@ -52,9 +48,7 @@ const obstacle = {
     speed: 6
 };
 
-// ----------------------------
-// BOTÓN JUGAR
-// ----------------------------
+
 
 startBtn.addEventListener("click", () => {
 
@@ -108,9 +102,7 @@ menuBtn.addEventListener("click", () => {
 
 });
 
-// ----------------------------
-// SALTO
-// ----------------------------
+
 
 document.addEventListener("keydown", (e) => {
 
@@ -123,9 +115,7 @@ document.addEventListener("keydown", (e) => {
 
 });
 
-// ----------------------------
-// JUGADOR
-// ----------------------------
+
 
 function drawPlayer() {
 
@@ -145,9 +135,7 @@ function drawPlayer() {
 
 }
 
-// ----------------------------
-// OBSTÁCULO
-// ----------------------------
+
 
 function drawObstacle() {
 
@@ -162,9 +150,7 @@ function drawObstacle() {
 
 }
 
-// ----------------------------
-// UPDATE
-// ----------------------------
+
 
 function update() {
 
@@ -233,7 +219,7 @@ console.log("Vidas:", lives);
 
 obstacle.x = canvas.width;
 
-// Reiniciar el salto
+
 player.y = groundY;
 player.velocityY = 0;
 player.jumping = false;
@@ -244,25 +230,22 @@ player.jumping = false;
 
 
 
-// ----------------------------
-// DRAW
-// ----------------------------
+
 
 function draw() {
 
     ctx.clearRect(0, 0, canvas.width, canvas.height);
 
-    // Cielo
-
+  
     ctx.fillStyle = "#87CEEB";
     ctx.fillRect(0, 0, canvas.width, canvas.height);
 
-    // Suelo
+    
 
     ctx.fillStyle = "#4CAF50";
     ctx.fillRect(0, 430, canvas.width, 70);
 
-    // Vidas
+  
 
     ctx.fillStyle = "white";
     ctx.font = "25px Arial";
@@ -274,9 +257,7 @@ function draw() {
 
 }
 
-// ----------------------------
-// GAME LOOP
-// ----------------------------
+
 
 function loop() {
 

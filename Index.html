@@ -15,17 +15,14 @@
 
 <body>
 
-    <!-- ========================= -->
-    <!-- MENÚ PRINCIPAL -->
-    <!-- ========================= -->
 
-    <div id="menu" class="screen active">
+    <div class="menu screen active">
 
         <h1>🔺 Triangle Runner</h1>
 
         <div class="menu-box">
 
-            <button id="startBtn">
+            <button class="startBtn">
                 Jugar
             </button>
 
@@ -33,11 +30,8 @@
 
     </div>
 
-    <!-- ========================= -->
-    <!-- JUEGO -->
-    <!-- ========================= -->
-
-    <div id="game">
+    
+    <div class="game">
 
     <div class="game-frame">
 
@@ -49,41 +43,38 @@
 
             <div class="hud">
 
-                <span id="livesHUD">❤️❤️❤️</span>
+                <span class="livesHUD">❤️❤️❤️</span>
 
             </div>
 
         </div>
 
-        <canvas id="canvas" width="900" height="500"></canvas>
+        <canvas class="canvas" width="900" height="500"></canvas>
 
         <div class="bottom-bar">
 
             <span>ESPACIO = SALTAR</span>
 
-            <span id="difficultyHUD">NORMAL</span>
-
+           
         </div>
 
     </div>
 
 </div>
 
-    <!-- ========================= -->
-    <!-- GAME OVER -->
-    <!-- ========================= -->
+    
 
-    <div id="gameOver" class="screen">
+    <div class="gameOver screen">
 
         <h1>GAME OVER</h1>
 
         <div class="menu-box">
 
-            <button id="restartBtn">
+            <button class="restartBtn">
                 Reiniciar
             </button>
 
-            <button id="menuBtn">
+            <button class="menuBtn">
                 Volver al menú
             </button>
 
